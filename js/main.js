@@ -92,7 +92,7 @@
     { level: 'Beginning I', slug: 'beginning-i', body: "Start at the beginning, and enjoy it. This class is for true beginners and for anyone who took Spanish at school but still can't speak it. You'll acquire the top 100+ verbs and words through storytelling and finish able to talk about yourself in the present tense.", cta: 'See Beginning I' },
     { level: 'Beginning I', slug: 'beginning-i', body: 'Beginning I is still your class. You have a few words already, which will make the first weeks comfortable rather than easy, and you’ll build real spoken fluency in the present tense from there.', cta: 'See Beginning I' },
     { level: 'Beginning II', slug: 'beginning-ii', body: 'You can speak on familiar topics in the present, so Beginning II is the right jump: real language in real situations, the basic past tense from the first class, and everything from Beginning I reinforced.', cta: 'See Beginning II' },
-    { level: 'Intermediate', slug: 'intermediate', body: 'You are ready for Intermediate (prerequisite: Beginning I & II). Expect a review of the present indicative, then the past tense, all through stories and small-group talking rather than drills.', cta: 'See Intermediate' },
+    { level: 'Intermediate', slug: 'intermediate', body: 'You are ready for Intermediate (prerequisite: Beginning II or equivalent). Expect a review of the present indicative, then the past tense, all through stories and small-group talking rather than drills.', cta: 'See Intermediate' },
     { level: 'Advanced I', slug: 'advanced-i', body: "You already narrate in the past and read comfortably, so Advanced I fits: a guided conversation course entirely in Spanish, across the past, present, future and subjunctive.", cta: 'See Advanced I' },
     { level: 'Advanced II', slug: 'advanced-ii', body: 'You belong in the top class: abstract ideas across multiple tenses, real conversation at pace, and no grammar drills in sight. Advanced II continues Advanced I and needs teacher approval.', cta: 'See Advanced II' },
     { level: 'Advanced II', slug: 'advanced-ii', body: 'You can do everything on the list, so come talk to Profe Linda about Advanced II.', cta: 'See Advanced II' }
@@ -161,7 +161,8 @@
         format: 'Live via Zoom',
         meets: 'Thursdays, 5:20 to 7:00pm · 7 weeks',
         term: 'Jan 28 to Mar 11, 2027',
-        novel: 'Pobre Ana (paperback).',
+        novelTitle: 'Pobre Ana',
+        novel: ' (paperback).',
         workbook: 'Amazon: LSF Beginning I curriculum.',
         workbookUrl: 'https://www.amazon.com/dp/B0DX29JDT3',
         coverUrl: 'https://www.tprsbooks.com/shop/pobre-ana/',
@@ -172,7 +173,8 @@
         name: 'Beginning II',
         meets: 'Thursdays, 5:20 to 7:00pm · 7 weeks',
         term: 'Oct 22 to Dec 10, 2026',
-        novel: 'Aventuras en el Día de los Muertos.',
+        novelTitle: 'Aventuras en el Día de los Muertos',
+        novel: '.',
         workbook: 'Amazon: LSF curriculum book.',
         workbookUrl: 'https://www.amazon.com/dp/B0FVFM4JPP',
         coverUrl: 'https://www.tprsbooks.com/shop/aventuras-en-el-dia-de-los-muertos/',
@@ -181,10 +183,12 @@
       },
       'intermediate': {
         name: 'Intermediate',
-        prereq: 'Beginning I & II',
+        prereq: 'After {link} or equivalent',
+        prereqLink: { text: 'Beginning II', href: 'all-classes.html#beginning-ii' },
         meets: 'Wednesdays, 5:20 to 7:00pm · 6 weeks',
         term: 'Feb 3 to Mar 10, 2027',
-        novel: 'Robo en la Noche, by Kristy Placido (paperback).',
+        novelTitle: 'Robo en la Noche',
+        novel: ', by Kristy Placido (paperback).',
         workbook: 'Amazon: LSF curriculum book — link coming soon. Email Profe Linda if you need it sooner.',
         coverUrl: 'https://www.waysidepublishing.com/languages/spanish/robo-en-la-noche',
         novelImg: 'img/novel-robo-en-la-noche.webp',
@@ -195,8 +199,8 @@
         prereq: 'Comfortable with the subjunctive and most tenses; teacher approval',
         meets: 'Tuesdays, 5:20 to 7:00pm · 5 weeks',
         term: 'Feb 9 to Mar 9, 2027',
-        novel: 'La Casa en Mango Street, by Sandra Cisneros (25th anniversary edition, translated by Elena Poniatowska).',
-        novelUrl: 'https://www.amazon.com/dp/B00C8S9VAW',
+        novelTitle: 'La Casa en Mango Street',
+        novel: ', by Sandra Cisneros (25th anniversary edition, translated by Elena Poniatowska).',
         workbook: 'Amazon: activity guide for this novel — link coming soon. Email Profe Linda if you need it sooner.',
         coverUrl: 'https://www.amazon.com/dp/B00C8S9VAW',
         novelImg: 'img/novel-casa-mango-street.webp',
@@ -212,7 +216,8 @@
         prereq: 'Comfortable speaking Spanish; teacher approval (Advanced I recommended, not required)',
         meets: 'Tuesdays, 5:20 to 7:00pm · 5 weeks',
         term: 'Oct 20 to Nov 17, 2026',
-        novel: 'Vida o Muerte en el Cusco, by Lisa Ray Turner and Blaine Ray — same novel, continued.',
+        novelTitle: 'Vida o Muerte en el Cusco',
+        novel: ', by Lisa Ray Turner and Blaine Ray — same novel, continued.',
         workbook: 'Amazon: Advanced Activity & Comprehension Guide.',
         workbookUrl: 'https://www.amazon.com/dp/B0HJ6TSK97',
         coverUrl: 'https://www.tprsbooks.com/shop/vida-o-muerte-en-el-cusco/',
@@ -240,15 +245,14 @@
     document.getElementById('ty-meets').textContent = data.meets;
     document.getElementById('ty-term').textContent = data.term;
     var novelEl = document.getElementById('ty-novel');
-    novelEl.textContent = data.novel + ' ';
-    if (data.novelUrl) {
-      var novelLink = document.createElement('a');
-      novelLink.href = data.novelUrl;
-      novelLink.target = '_blank';
-      novelLink.rel = 'noopener';
-      novelLink.textContent = 'Buy on Amazon →';
-      novelEl.appendChild(novelLink);
-    }
+    novelEl.textContent = '';
+    var novelLink = document.createElement('a');
+    novelLink.href = data.coverUrl;
+    novelLink.target = '_blank';
+    novelLink.rel = 'noopener';
+    novelLink.textContent = data.novelTitle;
+    novelEl.appendChild(novelLink);
+    novelEl.appendChild(document.createTextNode(data.novel));
     var workbookEl = document.getElementById('ty-workbook');
     workbookEl.textContent = data.workbook + ' ';
     if (data.workbookUrl) {
@@ -292,7 +296,19 @@
     }
     if (data.prereq) {
       document.getElementById('ty-prereq-row').hidden = false;
-      document.getElementById('ty-prereq').textContent = data.prereq;
+      var prereqEl = document.getElementById('ty-prereq');
+      if (data.prereqLink) {
+        var parts = data.prereq.split('{link}');
+        var pl = document.createElement('a');
+        pl.href = data.prereqLink.href;
+        pl.textContent = data.prereqLink.text;
+        prereqEl.textContent = '';
+        prereqEl.appendChild(document.createTextNode(parts[0]));
+        prereqEl.appendChild(pl);
+        prereqEl.appendChild(document.createTextNode(parts[1] || ''));
+      } else {
+        prereqEl.textContent = data.prereq;
+      }
     }
     if (data.continuation) {
       var wrap = document.getElementById('ty-continuation-wrap');
