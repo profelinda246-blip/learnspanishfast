@@ -196,7 +196,7 @@
       },
       'advanced-i': {
         name: 'Advanced I',
-        prereq: 'Comfortable with the subjunctive and most tenses; teacher approval',
+        prereq: 'Comfortable with the subjunctive and most tenses',
         meets: 'Tuesdays, 5:20 to 7:00pm · 5 weeks',
         term: 'Feb 9 to Mar 9, 2027',
         novelTitle: 'La Casa en Mango Street',
