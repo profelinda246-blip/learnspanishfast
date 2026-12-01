@@ -158,7 +158,7 @@
     var CLASSES = {
       'beginning-i': {
         name: 'Beginning I',
-        format: 'In person at Cuesta College, SLO, or live via Zoom',
+        format: 'Live via Zoom',
         meets: 'Thursdays, 5:20 to 7:00pm · 7 weeks',
         term: 'Jan 28 to Mar 11, 2027',
         novel: 'Pobre Ana (paperback).',
@@ -211,13 +211,12 @@
         name: 'Advanced II',
         prereq: 'Comfortable speaking Spanish; teacher approval (Advanced I recommended, not required)',
         meets: 'Tuesdays, 5:20 to 7:00pm · 5 weeks',
-        term: 'Oct 20 to Nov 17, 2026',
-        novel: 'Vida o Muerte en el Cusco, by Blaine Ray — same novel, continued.',
-        workbook: 'Amazon: Advanced Activity & Comprehension Guide.',
-        workbookUrl: 'https://www.amazon.com/dp/B0HJ6TSK97',
-        coverUrl: 'https://www.tprsbooks.com/shop/vida-o-muerte-en-el-cusco/',
-        novelImg: 'img/novel-vida-o-muerte-cusco.jpg',
-        novelAlt: 'Vida o Muerte en el Cusco novel cover, by Lisa Ray Turner and Blaine Ray'
+        term: 'Mar 23 to Apr 20, 2027',
+        // TODO: novel not picked yet. When Linda confirms it, fill in novel, workbook(Url),
+        // coverUrl, novelImg and novelAlt like the other classes.
+        novel: 'To be announced. Profe Linda will email you the title and where to buy it.',
+        workbook: 'Announced with the novel.',
+        novelName: 'to be announced'
       }
     };
 
