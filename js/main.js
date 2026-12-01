@@ -94,7 +94,7 @@
     { level: 'Beginning II', slug: 'beginning-ii', body: 'You can speak on familiar topics in the present, so Beginning II is the right jump: real language in real situations, the basic past tense from the first class, and everything from Beginning I reinforced.', cta: 'See Beginning II' },
     { level: 'Intermediate', slug: 'intermediate', body: 'You are ready for Intermediate (prerequisite: Beginning II or equivalent). Expect a review of the present indicative, then the past tense, all through stories and small-group talking rather than drills.', cta: 'See Intermediate' },
     { level: 'Advanced I', slug: 'advanced-i', body: "You already narrate in the past and read comfortably, so Advanced I fits: a guided conversation course entirely in Spanish, across the past, present, future and subjunctive.", cta: 'See Advanced I' },
-    { level: 'Advanced II', slug: 'advanced-ii', body: 'You belong in the top class: abstract ideas across multiple tenses, real conversation at pace, and no grammar drills in sight. Advanced II continues Advanced I and needs teacher approval.', cta: 'See Advanced II' },
+    { level: 'Advanced II', slug: 'advanced-ii', body: 'You belong in the top class: abstract ideas across multiple tenses, real conversation at pace, and no grammar drills in sight. Advanced II continues Advanced I, and confident speakers can also join it directly.', cta: 'See Advanced II' },
     { level: 'Advanced II', slug: 'advanced-ii', body: 'You can do everything on the list, so come talk to Profe Linda about Advanced II.', cta: 'See Advanced II' }
   ];
 
@@ -206,14 +206,14 @@
         novelImg: 'img/novel-casa-mango-street.webp',
         novelAlt: 'La Casa en Mango Street novel cover, by Sandra Cisneros, translated by Elena Poniatowska (25th anniversary edition)',
         continuation: {
-          text: 'Advanced I & II are designed as one continuous course, and that’s still what we recommend — but if you’re already a confident speaker, Advanced II can be taken on its own with Profe Linda’s approval. If you haven’t registered for it yet and want to continue, here’s the link.',
+          text: 'Advanced I & II are designed as one continuous course, and that’s still what we recommend — but if you’re already a confident speaker, Advanced II can be taken on its own. If you haven’t registered for it yet and want to continue, here’s the link.',
           href: 'https://buy.stripe.com/6oUaEQ1fafEz74pbCycZa05',
           linkText: 'Register for Advanced II →'
         }
       },
       'advanced-ii': {
         name: 'Advanced II',
-        prereq: 'Comfortable speaking Spanish; teacher approval (Advanced I recommended, not required)',
+        prereq: 'Comfortable speaking Spanish (Advanced I recommended, not required)',
         meets: 'Tuesdays, 5:20 to 7:00pm · 5 weeks',
         term: 'Oct 20 to Nov 17, 2026',
         novelTitle: 'Vida o Muerte en el Cusco',
