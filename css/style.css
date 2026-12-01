@@ -380,7 +380,7 @@ blockquote cite { font-size: 13px; color: var(--muted); font-style: normal; }
 .level-step { font-size: 13px; color: var(--accent); margin-bottom: 12px; }
 .level-card h2 { font-size: clamp(27px, 3.2vw, 38px); line-height: 1.02; letter-spacing: -0.045em; margin: 0 0 14px; }
 .level-blurb { font-size: 16px; line-height: 1.62; font-weight: 300; color: var(--body-text); margin: 0 0 20px; }
-.level-ready-label { font-size: 14px; color: var(--muted); margin-bottom: 6px; }
+.level-ready-label { font-size: 18px; font-weight: 700; color: var(--ink); margin-bottom: 8px; letter-spacing: -0.01em; }
 .level-ready { font-size: 15px; line-height: 1.6; color: var(--body-text-2); }
 .level-details { display: grid; gap: 14px; }
 .detail-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--border); padding-bottom: 12px; }
