@@ -402,6 +402,23 @@ blockquote cite { font-size: 13px; color: var(--muted); font-style: normal; }
 .step-n { font-size: 30px; font-weight: 500; letter-spacing: -0.05em; color: var(--accent); margin-bottom: 14px; }
 .step-card h3 { font-size: 21px; font-weight: 500; letter-spacing: -0.035em; margin: 0 0 12px; }
 .step-card p { font-size: 16px; line-height: 1.62; font-weight: 300; color: var(--body-text); }
+/* Links inside class-card detail rows and step cards get an underline,
+   so a book title reads as clickable rather than just colored text. */
+.detail-value a, .step-card p a { border-bottom: 1px solid rgba(var(--accent-rgb), 0.45); }
+.detail-value a:hover, .step-card p a:hover { border-bottom-color: var(--ink); }
+
+/* "Required materials": one row per level with direct buy buttons. */
+.materials-lead { max-width: 40em; margin: 0 0 clamp(24px, 3vw, 36px); }
+.shop-list { border-top: 1px solid var(--border); margin-bottom: clamp(32px, 4vw, 48px); }
+.shop-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; padding: 18px 0; border-bottom: 1px solid var(--border); }
+.shop-level { flex: 0 0 190px; font-size: 19px; font-weight: 500; letter-spacing: -0.03em; }
+.shop-n { display: block; font-size: 13px; font-weight: 400; letter-spacing: 0; color: var(--accent); margin-bottom: 2px; }
+.shop-row .pill { font-size: 14px; }
+.shop-pending { font-size: 14px; color: var(--muted); padding: 10px 0; }
+@media (max-width: 600px) {
+  .shop-level { flex-basis: 100%; }
+  .shop-row .pill { width: 100%; justify-content: center; text-align: center; }
+}
 .copyright-note { font-size: 15px; line-height: 1.7; color: var(--muted); margin: 24px 0 0; max-width: 44em; }
 
 /* -------------------------------------------------------------- about page */
