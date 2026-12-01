@@ -95,7 +95,7 @@
     { level: 'Intermediate', slug: 'intermediate', body: 'You are ready for Intermediate (prerequisite: Beginning I & II). Expect a review of the present indicative, then the past tense, all through stories and small-group talking rather than drills.', cta: 'See Intermediate' },
     { level: 'Advanced I', slug: 'advanced-i', body: "You already narrate in the past and read comfortably, so Advanced I fits: a guided conversation course entirely in Spanish, across the past, present, future and subjunctive.", cta: 'See Advanced I' },
     { level: 'Advanced II', slug: 'advanced-ii', body: 'You belong in the top class: abstract ideas across multiple tenses, real conversation at pace, and no grammar drills in sight. Advanced II continues Advanced I and needs teacher approval.', cta: 'See Advanced II' },
-    { level: 'Advanced II', slug: 'advanced-ii', body: 'You can do everything on the list, so come talk to Profe Linda about Advanced II or the in-person storytelling and book club.', cta: 'See Advanced II' }
+    { level: 'Advanced II', slug: 'advanced-ii', body: 'You can do everything on the list, so come talk to Profe Linda about Advanced II.', cta: 'See Advanced II' }
   ];
 
   function initPlacement() {
@@ -158,7 +158,7 @@
     var CLASSES = {
       'beginning-i': {
         name: 'Beginning I',
-        format: 'In person at Cuesta College, SLO, or live via Zoom',
+        format: 'Live via Zoom',
         meets: 'Thursdays, 5:20 to 7:00pm · 7 weeks',
         term: 'Jan 28 to Mar 11, 2027',
         novel: 'Pobre Ana (paperback).',
