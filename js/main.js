@@ -385,22 +385,27 @@
         '<div class="lsf-pop__body">' +
           '<button type="button" class="lsf-pop__close" data-close aria-label="Close">&times;</button>' +
           '<div class="lsf-pop__form-wrap">' +
-            '<div class="eyebrow">¡Hola! · Join the list</div>' +
-            '<h2 id="lsf-pop-title">Be the first to know when a <em>new class</em> starts</h2>' +
-            '<p class="lsf-pop__text">A new Beginning I group starts every month. Get the dates before spots fill up, plus short Spanish tips from Profe Linda.</p>' +
-            '<ul class="lsf-pop__list"><li>New class dates &amp; early registration</li><li>Easy Spanish tips you can use right away</li><li>No spam. Unsubscribe anytime.</li></ul>' +
+            '<div class="eyebrow">¡Hola! · Free mini-lesson</div>' +
+            '<h2 id="lsf-pop-title">Read your first story in Spanish, <em>in 15 minutes</em></h2>' +
+            '<p class="lsf-pop__text">Even if you’ve never studied a word. A short, funny story with audio, so you can feel how our classes work.</p>' +
+            '<ul class="lsf-pop__list"><li>20 easy words and a story you’ll actually understand</li><li>Audio to listen and read along</li><li>Plus new class dates and Spanish tips. No spam.</li></ul>' +
             '<form class="lsf-pop__form" action="' + KIT_URL + '" method="post" target="lsf-kit-frame" novalidate>' +
               '<label for="lsf-pop-email">Email address</label>' +
               '<input id="lsf-pop-email" type="email" name="email_address" placeholder="Your email address" autocomplete="email" required>' +
-              '<button type="submit" class="pill pill--accent">Keep me posted</button>' +
+              '<button type="submit" class="pill pill--accent">Get my free story</button>' +
               '<p class="lsf-pop__msg" aria-live="polite"></p>' +
             '</form>' +
           '</div>' +
           '<div class="lsf-pop__done" hidden>' +
             '<div class="eyebrow">¡Gracias!</div>' +
-            '<h2>You’re in!</h2>' +
-            '<p class="lsf-pop__text">Thanks for joining. You’ll be the first to hear about new class dates, plus Spanish tips from Profe Linda. If our emails land in Promotions or Spam, move them to your inbox so you don’t miss a thing.</p>' +
-            '<button type="button" class="pill pill--outline" data-close>Back to the site</button>' +
+            '<h2>Your story is ready!</h2>' +
+            '<p class="lsf-pop__text">Everything is on one page: your 20 words, the story with audio, and a quick 5-question quiz. Prefer paper? Download the PDF to print.</p>' +
+            '<div class="lsf-pop__actions">' +
+              '<a href="story.html" class="pill pill--accent">Start the mini-lesson</a>' +
+              '<a href="downloads/un-perro-que-habla-espanol.pdf" target="_blank" rel="noopener" class="pill pill--outline">Download the PDF</a>' +
+            '</div>' +
+            '<p class="lsf-pop__fine">You’re also on Profe Linda’s list for new class dates and tips. Unsubscribe anytime.</p>' +
+            
           '</div>' +
         '</div>' +
       '</div>' +
@@ -425,7 +430,7 @@
       store('lsf_signup', 'done');
       pop.querySelector('.lsf-pop__form-wrap').hidden = true;
       pop.querySelector('.lsf-pop__done').hidden = false;
-      pop.querySelector('.lsf-pop__done button').focus();
+      pop.querySelector('.lsf-pop__done a').focus();
     }
 
     pop.addEventListener('click', function (e) { if (e.target.closest('[data-close]')) close(); });
@@ -456,7 +461,7 @@
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, d: d }; }); })
         .then(function (res) {
           if (res.ok && (!res.d.status || res.d.status === 'success' || res.d.status === 'quarantined')) { done(); return; }
-          btn.disabled = false; btn.textContent = 'Keep me posted';
+          btn.disabled = false; btn.textContent = 'Get my free story';
           msg.textContent = 'Something went wrong. Please check your email and try again.';
         })
         .catch(function () {               // blocked by the browser: send the normal way instead
