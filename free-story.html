@@ -165,6 +165,7 @@ src="https://www.facebook.com/tr?id=1054543800235398&ev=PageView&noscript=1"
 </footer>
 
 <iframe name="lp-kit-frame" title="" hidden></iframe>
+<script src="/js/lead-hook.js"></script>
 <script>
 (function () {
   var TY = '/free-story-thank-you';
@@ -180,6 +181,7 @@ src="https://www.facebook.com/tr?id=1054543800235398&ev=PageView&noscript=1"
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
         e.preventDefault(); msg.textContent = 'Please enter a valid email address.'; input.focus(); return;
       }
+      if (window.lsfLeadPing) window.lsfLeadPing(email, 'landing');
       if (!window.fetch) { setTimeout(go, 700); return; }
       e.preventDefault();
       msg.textContent = ''; btn.disabled = true; btn.textContent = 'Sending…';

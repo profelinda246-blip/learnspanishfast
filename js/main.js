@@ -6,6 +6,12 @@
 (function () {
   'use strict';
 
+  if (!window.lsfLeadPing) {
+    var lh = document.createElement('script');
+    lh.src = '/js/lead-hook.js';
+    document.head.appendChild(lh);
+  }
+
   /* ------------------------------------------------------ courses flyout
      Opens on hover (desktop) and on focus/click (keyboard + touch).
      Closes on mouseleave, Escape, or a click outside. This fixes the
@@ -454,6 +460,7 @@
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
         e.preventDefault(); msg.textContent = 'Please enter a valid email address.'; input.focus(); return;
       }
+      if (window.lsfLeadPing) window.lsfLeadPing(email, 'popup');
       if (!window.fetch) { setTimeout(done, 400); return; }   // old browsers: plain form post into the hidden frame
       e.preventDefault();
       msg.textContent = ''; btn.disabled = true; btn.textContent = 'Sending…';
